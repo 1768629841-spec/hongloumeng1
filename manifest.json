@@ -1,0 +1,24 @@
+{
+  "name": "如果你生在大观园｜文学人格测试",
+  "short_name": "大观园测试",
+  "description": "24 道题、约 6–8 分钟完成的大观园文学人格探索",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#100c0a",
+  "background_color": "#100c0a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#100c0a"/>
+  <circle cx="256" cy="200" r="80" fill="#a98545" opacity="0.8"/>
+  <path d="M 176 280 Q 256 380 336 280" stroke="#852f2b" stroke-width="8" fill="none"/>
+  <text x="256" y="420" text-anchor="middle" font-family="serif" font-size="48" fill="#ead9b4">大观</text>
+</svg>
